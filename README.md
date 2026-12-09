@@ -49,7 +49,7 @@
 * [Pernyataan Penggunaan AI](docs/penggunaan-ai.md)
 
 ## Video Presentasi
-​Tautan Video: [Tempelkan Link YouTube Unlisted / Google Drive Publik di Sini]
+​Tautan Video : https://www.instagram.com/reel/Dgu3aR5SWnG/?fqnt=YmVndTZjZXJqbmNl
 
 ## Keterbatasan & Pustaka yang Digunakan
 * Keterbatasan: Input nama lokasi tidak mendukung spasi (menggunakan format underscore seperti Kamar_08), dan data tersimpan di memori selama program berjalan.
