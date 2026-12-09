@@ -30,3 +30,5 @@
 * **Perintah Kompilasi:**
   ```bash
   gcc src/main.c -o wifi_kos
+* **Cara Menjalankan:**
+ ./wifi_kos.exe
