@@ -32,3 +32,25 @@
   gcc src/main.c -o wifi_kos
 * **Cara Menjalankan:**
  ./wifi_kos.exe
+
+## Contoh Penggunaan Singkat
+* Pilih menu 1 untuk menginput data kamar seperti nama kamar, jarak ke modem utama, ping, jumlah pengguna, dan status jaringan
+* Pilih menu 2 untuk melihat tabel seluruh titik beserta skor gangguan dan rekomendasi penyesuaian repeater/modem.
+* Pilih menu 3 untuk mengurutkan titik dari prioritas gangguan tertinggi.
+* Pilih menu 4 dan masukkan kata kunci (misalnya Kamar_07) untuk mencari hasil evaluasi titik tertentu.
+* Pilih menu 5 untuk melihat rekapitulasi dari keseluruhan data.
+
+## Tautan Dokumen Repository
+* [Usulan Masalah](docs/usulan-masalah.md)
+* [Rancangan Program](docs/rancangan-program.md)
+* [Laporan Akhir](docs/laporan.md)
+* [Hasil Pengujian](docs/pengujian.md)
+* [Catatan Proses](docs/catatan-proses.md)
+* [Pernyataan Penggunaan AI](docs/penggunaan-ai.md)
+
+## Video Presentasi
+​Tautan Video: [Tempelkan Link YouTube Unlisted / Google Drive Publik di Sini]
+
+## Keterbatasan & Pustaka yang Digunakan
+* Keterbatasan: Input nama lokasi tidak mendukung spasi (menggunakan format underscore seperti Kamar_08), dan data tersimpan di memori selama program berjalan.
+* Pustaka Standar C: <stdio.h> dan <string.h> (tanpa pustaka eksternal pihak ketiga).
