@@ -52,5 +52,5 @@
 ​Tautan Video : https://www.instagram.com/reel/Dgu3aR5SWnG/?fqnt=YmVndTZjZXJqbmNl
 
 ## Keterbatasan & Pustaka yang Digunakan
-* Keterbatasan: Input nama lokasi tidak mendukung spasi (menggunakan format underscore seperti Kamar_08), dan data tersimpan di memori selama program berjalan.
-* Pustaka Standar C: <stdio.h> dan <string.h> (tanpa pustaka eksternal pihak ketiga).
+* **Keterbatasan:** Input nama lokasi tidak mendukung spasi (menggunakan format underscore seperti Kamar_08), dan data tersimpan di memori selama program berjalan.
+* **Pustaka :** Materi Perkuliahan Algoritma dan Pemrograman, dan referensi bahasa C khususnya <stdio.h> dan <string.h>
